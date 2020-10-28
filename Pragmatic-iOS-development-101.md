@@ -1,13 +1,13 @@
-//CS Fundamental
+// CS Fundamental
 
-//iOS specific
+// iOS specific
 
-//iOS app architecturer
+// iOS app architecturer
 
-//Testing
+// Testing
 
-//CI/CD
+// CI/CD
 
-//iTunes/Upload app to store
+// iTunes/Upload app to store
 
-//Metrics
+// Metrics
