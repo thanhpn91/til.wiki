@@ -16,7 +16,15 @@ What is happening when we connect the device to xcode and install the app?
 
 
 What is Provisioning Profile?
-A provisioning profile is used to determine if the app can be installed on a particular device, it can have informations about which services an app is used (Keychain, Push Notification, iCloud, etc).
+A provisioning profile is used to determines if the app can be installed on a particular device, profile have informations about the app informations, which services an app is used (Keychain, Push Notification, iCloud, etc), which devices can be installed.
+
+[Images]
+
+How to create Provisioning Profile?
+Public + Private Key
+
+
+Differences between Individual vs Enterprise Account?
 
 
 References: 
