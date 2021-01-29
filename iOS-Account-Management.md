@@ -3,7 +3,10 @@ What is Provisioning Profile?
 The provisioning profile is connection between devices and the app that allows app to install on your devices. Provisioning profile include signing certificates, device identifiers and a bundle ID. You have to download a provisioning profile first to allowing an app to install on devices.
 
 Each Development Provisioning Profile will contains:
-[Images]
+
+
+![](https://github.com/thanhpn91/til/blob/master/Resources/pp.png)
+
 
 - Certificates: represents the digital certificates you use to sign your iOS app for development and distribution.
 
