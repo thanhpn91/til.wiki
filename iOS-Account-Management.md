@@ -1,30 +1,24 @@
+What is Provisioning Profile?
+
+The provisioning profile is connection between devices and the app that allows app to install on your devices. Provisioning profile include signing certificates, device identifiers and a bundle ID. You have to download a provisioning profile first to allowing an app to install on devices.
+
+Each Development Provisioning Profile will contains:
+[Images]
+
+- Certificates: represents the digital certificates you use to sign your iOS app for development and distribution.
+
+- Device Lists: a list of devices that app can run on
+
+- AppID: a two-part string used to identify one or more apps from a single development team. 
+
+
+Differences between Individual vs Enterprise Account?
+
+Craft:
 Explains about provisioning profile 
 
 - provisioning profile for individual, enterprise account?
 - what is certificates?
-
-Provisioning Profile
-[Image]
-
-Development Certificates
-Unique Device Identifiers
-an App ID
-(1)
-
-What is happening when we connect the device to xcode and install the app?
-
-
-
-What is Provisioning Profile?
-A provisioning profile is used to determines if the app can be installed on a particular device, profile have informations about the app informations, which services an app is used (Keychain, Push Notification, iCloud, etc), which devices can be installed.
-
-[Images]
-
-How to create Provisioning Profile?
-Public + Private Key
-
-
-Differences between Individual vs Enterprise Account?
 
 
 References: 
