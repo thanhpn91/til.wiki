@@ -21,4 +21,5 @@ The provisioning profile is connection between devices and the app that allows a
 Differences between Individual vs Enterprise Account?
 
 References: 
+https://developer.apple.com/documentation/appstoreconnectapi/profiles
 https://abhimuralidharan.medium.com/what-is-a-provisioning-profile-in-ios-77987a7c54c2
